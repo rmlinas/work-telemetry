@@ -2,7 +2,7 @@
 
 A small, local-only Python CLI for measuring real command runs and recording manual task checkpoints, without collecting command arguments, output, labels, environment variables, or machine names. No network client, automatic retry, keepalive, telemetry server, or external runtime dependency.
 
-**Status:** private release candidate, version 0.1.0. License selection pending. Not yet published. Linux/POSIX only; Python 3.10+ (tested platform listed in verification report).
+**Status:** private release candidate, version 0.1.0. Licensed under [MIT](LICENSE). Not yet published. Linux/POSIX only; Python 3.10+ (tested platform listed in verification report).
 
 ## Quick start
 
