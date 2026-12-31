@@ -6,5 +6,5 @@ Local test date: 2026-12-31. Python 3.12.16 on Linux.
 - README quick-start workflow: passed with a synthetic command, one task and one finished attempt.
 - `python3 -m compileall -q worktelemetry tests`: passed.
 - Allowlisted text files only; searched for common key/token patterns and project-specific identifiers and checked Python imports for direct network modules. No matches in the verified source set. No actual usage records or production secrets included. These checks are not a guarantee of absence of every possible leak.
-- Dependencies: Python standard library only. No package install, no third-party graphics, no downloaded files. Source ownership and final license must be confirmed before publication.
-- No independent reviewer yet. Publication decision: **BLOCKED** pending license selection and independent review. This report does not claim Windows/macOS support, Python 3.10 execution, or cloud/provider quotas.
+- Dependencies: Python standard library only. No package install, no third-party graphics, no downloaded files. The owner selected MIT on 2026-12-31; confirm third-party provenance during the independent review.
+- No independent reviewer yet. Publication decision: **BLOCKED** pending independent review and explicit publication approval. This report does not claim Windows/macOS support, Python 3.10 execution, or cloud/provider quotas.
