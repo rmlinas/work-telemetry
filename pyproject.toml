@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worktelemetry"
+version = "0.1.0"
+description = "Local-only command telemetry with sanitized, allowlisted export."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "rmlinas" }]
+keywords = ["telemetry", "cli", "local", "privacy"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+worktelemetry = "worktelemetry.__main__:main"
+
+[tool.setuptools]
+packages = ["worktelemetry"]
